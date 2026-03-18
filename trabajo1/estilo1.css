@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+
+.ejer {
+    background-color: rgb(236, 0, 0);
+    padding: 5px 10px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.title {
+    font-size: 16px;
+}
+
+
+.contenido {
+    padding: 30px;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+p {
+    font-size: 18px;
+}
+
+a {
+    color: purple;
+    text-decoration: underline;
+}
